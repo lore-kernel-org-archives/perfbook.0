@@ -1,60 +1,86 @@
-Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=100.103.45.18
+Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.214.171
 ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
-	t=1796661672;
-	b=BKE1zSOOfpsEtfzVm+rmlXmldcuf3SGNqNntcQssVhsSiayPJUCJXVMkALx7HwEqVHvm
-	 2g1AdHP56gOHkO5bvPUCn2EJN+GuQZgctfRg1dqetSE2Q7GezmyIHTeTT4ggSRv8LDgn1
-	 sTkgQPkFVm5xCnw0FdHtSjPDjMyQG96gRTVsD7QLPCJ1pBI1Rey2wnQe3WQ06r1cZuhIj
-	 Or8Cf1KGv+CQ2plK4nGiFWjlKBCWdEkr53RPYOzFi3JR9Ehtjg/eSz/Io46AS32NxhEvQ
-	 I45x6qzbMMMIuy2580LbE1uNwfjeqSLOt0uute97AqLmrQF+WOKwSH8WK5ag4TdPpEA==
+	t=1796894183;
+	b=tO6dM0byPcnXY5249CACYefhnlsiveMb/Zz6sWxWCWyhSuV7yo7bfP2r+T+nJ6dY+2IC
+	 5ota2W0F6TrPG7laldb7XisaQi6VzW6DZBpiTt7L3iuhA3/a+FzuxQnicIuPc4Gxj4zJP
+	 Brl93IiNc94MWE2TwCHSMUiYyOdYsB2MqQtvWKhunsMNdNOphWhGVFYINX/nzMrXV3ksQ
+	 mR1Hr38i6q30QvXT6DhnHFuRnYL8HYPcW3HldJn+pvbKBrsfPhglUhDkJGj9KDWE+blIs
+	 YwYRqoWRgFbTSRMDMbH3yHlZiAttJG/tTrRTAeOjKM3IQUBBV1ceoi2fFxT5JgVQ0AQ==
 ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1796661672;
-	h=Received:DKIM-Signature:Received:Date:From:To:Cc:Subject:Message-ID:
-	 Reply-To:References:MIME-Version:Content-Type:Content-Disposition:
-	 In-Reply-To;
-	bh=Kwt4MKaC/SXhslxR5MKIgf8mSRQLxzZU0lVjyPGSUII=;
-	b=RMGqNAHkh0VDRpkCEF0GUSXr4hPC3OnaOJVM4a7+TvoRcz5ZoSVowTkb4hPfvjahS6It
-	 BBzgU8yVR95uoERjYuXsBcXHCfzoHIQv6TWHIdm+p+WwQ+nnP0xSOYP6VwrVkrj2Y1/Tj
-	 ChB0nrB61sC4TSzwoQqQMn8xQkQ8fHIEDm9IOPkAbxXaP1FJfjZL64usl1scElTXNgvg1
-	 aNOOG7j+QTgGhxCHwkVJLu1iv4RpzY9P4zz6VdiLe4CsfV/4dscRRf+2vin9G8ubg1GRh
-	 feWBut8s/GL+y0JM+jnY9xglPWQ7kF9s+xd5Mp0RaeYDg3iRA/hDCU4keHsip2mKqhA==
+	a=rsa-sha256; c=relaxed/relaxed; t=1796894183;
+	h=DMARC-Filter:Received:DKIM-Signature:X-Google-DKIM-Signature:
+	 X-Gm-Message-State:X-Gm-Gg:X-Received:Received:Message-ID:Date:
+	 MIME-Version:User-Agent:Content-Language:To:Cc:From:Subject:
+	 Content-Type:Content-Transfer-Encoding;
+	bh=vXBtgAEg/gfWxl+0WNoMS4wNuCgsaaOoRHi+HNqjing=;
+	b=j6KxP1ugUSCJZ4dznWxZc/uYVBSCpo80oA/Y2L8TczNhewHQ9bfOE/AswIqAljbk8WyT
+	 m9iZ1R99HjrTIYeAV46yEhwDK4k0Yx82rc4cqfj5UvusY6axQwEyxuExqCqUTCdApyGE/
+	 SxdvsObskWTCU41VXGm/HAZhtfeOEShXDBCKMRhB4eM5UFhKwx2L0L/VROVadci0nBHQi
+	 TidMB6QSkcJB4074jgs1Rc/7vBHeBWhsE9apAxYLpoEN6+dE8myTUYBJtDx9MachSqRVO
+	 kq20FQ3o+tLyBtOtzb7qHEia76WMZCLNjDCGDilyZR2aj2Zb7aVX9aoyB3wYjzDidzQ==
 ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
-	dkim=pass header.d=kernel.org header.i=@kernel.org header.a=rsa-sha256 header.s=k20260515 header.b=ikq5pkdc;
-	arc=none smtp.remote-ip=100.103.45.18
-Received: from smtp.kernel.org (quasi.space.kernel.org [100.103.45.18])
-	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
-	 key-exchange X25519 server-signature ECDSA (prime256v1))
+	dmarc=pass header.from=gmail.com;
+	spf=pass smtp.mailfrom=gmail.com;
+	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=Tqnmvea3;
+	arc=none smtp.remote-ip=209.85.214.171
+Received: from mail-pl1-f171.google.com (mail-pl1-f171.google.com [209.85.214.171])
+	(using TLSv1.3 with cipher TLS_AES_128_GCM_SHA256 (128/128 bits)
+	 key-exchange X25519 server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 7A9B6606A681
-	for <perfbook@vger.kernel.org>; Mon,  7 Dec 2026 16:41:12 +0000 (UTC)
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 1EAF4606A31D
+	for <perfbook@vger.kernel.org>; Thu, 10 Dec 2026 09:16:21 +0000 (UTC)
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 1EAF4606A31D
+Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=gmail.com
+Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=gmail.com
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (2048-bit key) header.d=kernel.org header.i=@kernel.org header.a=rsa-sha256 header.s=k20260515 header.b=ikq5pkdc
-Received: by smtp.kernel.org (Postfix) with ESMTPSA id 058FE1F00A10;
-	Mon,  7 Dec 2026 16:41:12 +0000 (UTC)
-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=kernel.org;
-	s=k20260515; t=1796661672;
-	bh=Kwt4MKaC/SXhslxR5MKIgf8mSRQLxzZU0lVjyPGSUII=;
-	h=Date:From:To:Cc:Subject:Reply-To:References:In-Reply-To;
-	b=ikq5pkdcN+ZH6SXlhfjh54JOYJ1Nh2Gzq9Qe64GoNo5rMpQU0btJoCJVvA56Tkv6b
-	 IwylmMW6OEePtF9MS/Uj93Jn0pwzNTKb7xBxZSca8/CBPfUVaUR3GKiB8W6bit60eQ
-	 cS1XWcIE3y4imbkegX3nQAhdugKQFHPqcszjSZXDQvqvWKcVmMidOgLAUnrVfCoWTC
-	 rfg9Z2aRJENfZExX/Ep6w0L7rbYeDm0UemGz2U4eIMlGHr4k77f2BipGzds2aXwU3l
-	 DPsRLmfYOduXOufUDAdeRk5mJ6X9Ei2aSwCh+e2sfA1oTa+lmQ3WN/lynZ8UFhLzpG
-	 VUXa4oanUbsnQ==
-Received: by paulmck-ThinkPad-P17-Gen-1.home (Postfix, from userid 1000)
-	id BC1F1CE0812; Mon,  7 Dec 2026 08:41:11 -0800 (PST)
-Date: Mon, 7 Dec 2026 08:41:11 -0800
-From: "Paul E. McKenney" <paulmck@kernel.org>
-To: Akira Yokosawa <akiyks@gmail.com>
-Cc: perfbook@vger.kernel.org
-Subject: Re: Fw: Perfbook | Failed pipeline for master | 46d8e618
-Message-ID: <df23dbcc-e4f4-4f48-abfe-231e604d2091@paulmck-laptop>
-Reply-To: paulmck@kernel.org
-References: <0f531833-a153-4373-b101-57979f8f9e6c@paulmck-laptop>
- <83e86240-395d-4a38-9f95-42407f8ddb02@gmail.com>
- <283091bc-6331-4258-8b35-dd8f3e9fe71c@paulmck-laptop>
- <e45a5451-5a03-4511-9f60-7aca90574a4f@gmail.com>
- <4d163f22-5376-47d9-a44a-3fe8f0748f78@paulmck-laptop>
- <617504c4-b73f-41a4-bbd3-2d288729e23f@gmail.com>
+	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=Tqnmvea3
+Received: by mail-pl1-f171.google.com with SMTP id d9443c01a7336-2f0414c1062so12683405ad.2
+        for <perfbook@vger.kernel.org>; Thu, 10 Dec 2026 01:16:21 -0800 (PST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20260707; t=1796894181; x=1797498981; darn=vger.kernel.org;
+        h=content-transfer-encoding:content-type:subject:from:cc:to
+         :content-language:user-agent:mime-version:date:message-id:from:to:cc
+         :subject:date:message-id:reply-to:content-type;
+        bh=vXBtgAEg/gfWxl+0WNoMS4wNuCgsaaOoRHi+HNqjing=;
+        b=Tqnmvea3j5rhXa1QAlBVz5LWSijkG6xD+efl4S23I25/M42Z5iYTBdi9lCoKTXNp1h
+         Runp9OVsJn/84c/GX97PKEK2IMwiZjPUtBTxjW0sr0Lw9LbOJ6QxzBDbzO8fabwinOFK
+         aZKuzt8yIgIof55oAlpK8OgWbhDQZpXMgFEC+i6YjVGjKNkdmdu9opVoAD2S+XVrBmJJ
+         vYUY6nURVL+dsx7BhRAS2UJoIcVF9TVD2pe6xgCvxHwSYfhNVmXVkGb3hT4PeaAPl+gJ
+         ymVVMwT/O7mwZht43nT7ajx96TCaryMZFIsljx/fMpckTcg5o4FBs/YX4EHL5QycagWc
+         ZCmQ==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1796894181; x=1797498981;
+        h=content-transfer-encoding:content-type:subject:from:cc:to
+         :content-language:user-agent:mime-version:date:message-id:x-gm-gg
+         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to
+         :content-type;
+        bh=vXBtgAEg/gfWxl+0WNoMS4wNuCgsaaOoRHi+HNqjing=;
+        b=FkJXA0ACtAesqpBNIyE2vZa1Ks4EneAtuAsog0LhLdAYoVtKplnxVucYy/8/XlAW/C
+         9DCprDG+KBW1p7uGwVLBc3cgkORcd1POoitfPqXJ/gqri2mACI9tp1Q2GQ2YM7bQcJjn
+         MqLtI/7+e3OsHEpsyxuSzHM2ZcyjuRIgh+7H3v0oPLwjozBYsBFHy1X3Wh47ZnU6QOHo
+         HrT8bPkoh9zDeES96fQlxb+xJ+baegRvSzEGlQPBn1tIXsxT94uP8Yv2xIRGIlbfswA4
+         MVJLplCTpNaOWkaKQNdGaHZuFCheesyYS22fgxaI8p8gGq0BWt7HrimrhZ7pZ7Mj6/ed
+         M+Wg==
+X-Gm-Message-State: AB4q+uECw5gKrN98HeRuYuXTMkbmbR4fPTDIxYJr09qP6oFio/zfedDY
+	+prPWEO/6cLrq9vrDKL+xm6zJQcUA0FTPWhu4L4X+rO0IvI+CO7435ND
+X-Gm-Gg: AZFdTZdIUVN3sc9muo+OCBSkzwh5zjIE/Pq/clfyM99DeARR9Pxg89FMej36c9HdGGR
+	ya8kCSTZpuNdx1Ycpj3/uvh/V5x53QxbmDJ3n6BK7CivVeLJNwuJ8l1+ATdcsUBGCyv923A1Zoy
+	6L+uLavTKfukbBrIK8wea4YP2R9CN9mqNfgGMqk8AUHiUDuCZLQzypHUv0y3eWJG6ea3KYyBKhq
+	vOfIqq1XO+VS076UyFBKPa+h/ZM2l8AevHeEAu5vQt/BK6RZguATQ+3bmgzBWTFj10I+mkJS2e3
+	SOzKabzuk5ORHSC+rsKeFzPmbXl2EGly6NZwZlUBvMlU0079dCEqPiwPNoZkGQVZFBC2gAmZY0w
+	JPCDWhoUUzZjFWe102TaPlJMCmSRWawdPoo0MNN5grNnMfTTqLJsA2wjFDKpVcMyG6QPevGj6Nu
+	Z6I2ea4u6YAzJlHfciUA2wa2u79y3ZWTn6A6BpKmrCwZE7brr2w0MN8g4RUYF0htuTltNdBGANu
+	iKHs2621cwEkbI+a86I4d34J5eg0NVzFJhR6yL/nDreEx48RNAdG3MuxC5upTHTiPVHmq4Z+roJ
+	bWmXlm5rj/3AtVassubNOhIp0l83jcl/8XakF3nD6e5knQ3Yj/yNFNMgjU/H+Ip8tfPLp1s90g=
+	=
+X-Received: by 2002:a17:903:3c4e:b0:2ef:f61c:f72 with SMTP id d9443c01a7336-2f42c56c8b1mr49045205ad.72.1796894181239;
+        Thu, 10 Dec 2026 01:16:21 -0800 (PST)
+Received: from [10.0.2.15] (KD106167137155.ppp-bb.dion.ne.jp. [106.167.137.155])
+        by smtp.gmail.com with ESMTPSA id d9443c01a7336-2f42c3c7ba4sm35652655ad.41.2026.12.10.01.16.20
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Thu, 10 Dec 2026 01:16:20 -0800 (PST)
+Message-ID: <a4471d16-5f85-4916-a281-129f27d41b9d@gmail.com>
+Date: Thu, 10 Dec 2026 18:16:20 +0900
 X-Mailing-List: perfbook@vger.kernel.org
 List-Id: <perfbook.vger.kernel.org>
 List-Post: <mailto:perfbook@vger.kernel.org>
@@ -64,204 +90,55 @@ List-Unsubscribe: <mailto:perfbook+unsubscribe@vger.kernel.org>
 List-Owner: <mailto:perfbook+owner@vger.kernel.org>
 Precedence: list
 MIME-Version: 1.0
-Content-Type: text/plain; charset=us-ascii
-Content-Disposition: inline
-In-Reply-To: <617504c4-b73f-41a4-bbd3-2d288729e23f@gmail.com>
+User-Agent: Mozilla Thunderbird
+Content-Language: en-US
+To: "Paul E. McKenney" <paulmck@kernel.org>
+Cc: perfbook@vger.kernel.org, Akira Yokosawa <akiyks@gmail.com>
+From: Akira Yokosawa <akiyks@gmail.com>
+Subject: [PATCH -perfbook 0/7] Misc updates
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 7bit
 
-On Mon, Dec 07, 2026 at 04:39:20PM +0900, Akira Yokosawa wrote:
-> Hi Paul,
-> 
-> On Sat, 5 Dec 2026 18:15:24 -0800, Paul E. McKenney wrote:
-> [...]
-> 
-> > Good point, that should be 2:r1.  Does this diff below make things look
-> > better?
-> 
-> Close!  Please see below.
+Hi Paul,
 
-Good eyes, thank you!
+Here is a set of misc updates collected so far.
 
-> >> * On C-multwrite-reread-1.litmus and C-multwrite-reread-2.litmus
-> >>
-> >> Again they have "[1:r1; ptr; o0a]", but no r1 in P1().
-> >> Which r1 do you mean?
-> > 
-> > Ah, both 0:r1 and 2:r1!
-> > 
-> >> * Header comments in code snippets
-> >>
-> >> Your moving //\begin[snippet]... above header comments would result
-> >> in too wide code snippets for 2c builds when you start including
-> >> them into perfbook.
-> >>
-> >> As a tentative workaround, putting \fcvexclude at each line of
-> >> those header comments can suppress them from rendered.
-> > 
-> > I will apply this when I include it in the text, thank you!
-> > 
-> > And thank you for digging into this!!!
-> > 
-> > 							Thanx, Paul
-> > 
-> > ------------------------------------------------------------------------
-> > 
-> > diff --git a/CodeSamples/formal/herd/C-multwrite-overwrite-1.litmus b/CodeSamples/formal/herd/C-multwrite-overwrite-1.litmus
-> > index 2d802cd2..a1f18493 100644
-> > --- a/CodeSamples/formal/herd/C-multwrite-overwrite-1.litmus
-> > +++ b/CodeSamples/formal/herd/C-multwrite-overwrite-1.litmus
-> > @@ -12,6 +12,7 @@ C C-multwrite-overwrite-1
-> >   *)
-> >  
-> >  {
-> > +	int *2:r1;			(* \fcvexclude *)
-> >  	int o0a=0;
-> >  	int o0b=0;
-> >  	int o1a=0;
-> > @@ -44,5 +45,5 @@ P2(int **ptr)				//\lnlbl[P2start]
-> >  }					//\lnlbl[P2end]
-> >  
-> >  //\end[snippet]
-> > -locations [1:r1; ptr; o0a]		(* \lnlbl[locations_] *)
-> > +locations [2:r1; ptr; o0a]		(* \lnlbl[locations_] *)
-> >  exists (2:r2=1)				(* \lnlbl[exists_] *)
-> > diff --git a/CodeSamples/formal/herd/C-multwrite-reread-1.litmus b/CodeSamples/formal/herd/C-multwrite-reread-1.litmus
-> > index 867311e0..f8aa12a6 100644
-> > --- a/CodeSamples/formal/herd/C-multwrite-reread-1.litmus
-> > +++ b/CodeSamples/formal/herd/C-multwrite-reread-1.litmus
-> > @@ -16,6 +16,8 @@ C C-multwrite-reread-1
-> >   *)
-> >  
-> >  {
-> > +	int *0:r1;			(* \fcvexclude *)
-> > +	int *2:r1;			(* \fcvexclude *)
-> >  	int o0a=0;
-> >  	int o1a=0;
-> >  	int oiv=0;
-> > @@ -50,5 +52,5 @@ P2(int **ptr)				//\lnlbl[P2start]
-> >  }					//\lnlbl[P2end]
-> >  
-> >  //\end[snippet]
-> > -locations [1:r1; ptr; o0a]		(* \lnlbl[locations_] *)
-> > +locations [0:r1; 2:r1; ptr; o0a]	(* \lnlbl[locations_] *)
-> >  exists (2:r2=1)				(* \lnlbl[exists_] *)
-> > diff --git a/CodeSamples/formal/herd/C-multwrite-reread-2.litmus b/CodeSamples/formal/herd/C-multwrite-reread-2.litmus
-> > index 4bfbc548..a7ade20e 100644
-> > --- a/CodeSamples/formal/herd/C-multwrite-reread-2.litmus
-> > +++ b/CodeSamples/formal/herd/C-multwrite-reread-2.litmus
-> > @@ -19,6 +19,8 @@ C C-multwrite-reread-2
-> >   *)
-> >  
-> >  {
-> > +	int *0:r1;			(* \fcvexclude *)
-> > +	int *2:r1;			(* \fcvexclude *)
-> >  	int o0a=0;
-> >  	int o1a=0;
-> >  	int oiv=0;
-> > @@ -53,5 +55,5 @@ P2(int **ptr)				//\lnlbl[P2start]
-> >  }					//\lnlbl[P2end]
-> >  
-> >  //\end[snippet]
-> > -locations [1:r1; ptr; o0a]		(* \lnlbl[locations_] *)
-> > +locations [0:r1; 2:r1; ptr; o0a]	(* \lnlbl[locations_] *)
-> >  exists (2:r2=1)				(* \lnlbl[exists_] *)
-> 
-> I needed to apply diff below for warning-free compilation of
-> code generated by klitmus7.
-> 
-> -------------------------------------
-> diff --git a/CodeSamples/formal/herd/C-multwrite-reread-1.litmus b/CodeSamples/formal/herd/C-multwrite-reread-1.litmus
-> index f8aa12a6..7e30b77d 100644
-> --- a/CodeSamples/formal/herd/C-multwrite-reread-1.litmus
-> +++ b/CodeSamples/formal/herd/C-multwrite-reread-1.litmus
-> @@ -26,7 +26,7 @@ C C-multwrite-reread-1
->  
->  P0(int **ptr, int *o0a)                        //\lnlbl[P0start]
->  {
-> -       int r1;
-> +       int *r1;
->  
->         rcu_assign_pointer(*ptr, o0a);
->         synchronize_rcu();
-> diff --git a/CodeSamples/formal/herd/C-multwrite-reread-2.litmus b/CodeSamples/formal/herd/C-multwrite-reread-2.litmus
-> index a7ade20e..2648d286 100644
-> --- a/CodeSamples/formal/herd/C-multwrite-reread-2.litmus
-> +++ b/CodeSamples/formal/herd/C-multwrite-reread-2.litmus
-> @@ -29,7 +29,7 @@ C C-multwrite-reread-2
->  
->  P0(int **ptr, int *o0a)                        //\lnlbl[P0start]
->  {
-> -       int r1;
-> +       int *r1;
->  
->         rcu_assign_pointer(*ptr, o0a);
->         r1 = READ_ONCE(*ptr);
-> -------------------------------------
+Patch 1/7 is a quick fix to a warning from "make punctcheck"
+I think it is what you wanted to do.
 
-I guess the compiler wouldn't like my original much, and again, thank you!
+Patches 2/7 and 3/7 are followups to C-multwrite-* litmus tests
+regarding comment blocks.  I think this looks much nicer then
+adding \fcvexclude in every line of comments.
 
-I created a "Make ready for klitmus" commit with attribution.
+Patches 4/7 -- 6/7 are minor tweaks for compatibility of
+out build scripts and LaTeX package uses.
 
-> And JFYI, here are results from those 3 tests (under x86_64):
-> 
-> -------------------------------------
-> Test C-multwrite-overwrite-1 Allowed
-> Histogram (6 states)
-> 4       :>2:r1=oiv; 2:r2=0; [o0a]=1; [ptr]=o1a;
-> 6       :>2:r1=o1a; 2:r2=0; [o0a]=1; [ptr]=o1a;
-> 7       :>2:r1=o0b; 2:r2=0; [o0a]=1; [ptr]=o1a;
-> 895528  :>2:r1=oiv; 2:r2=0; [o0a]=1; [ptr]=o0b;
-> 1104454 :>2:r1=o1a; 2:r2=0; [o0a]=1; [ptr]=o0b;
-> 1       :>2:r1=o0b; 2:r2=0; [o0a]=1; [ptr]=o0b;
-> No
-> 
-> Witnesses
-> Positive: 0, Negative: 2000000
-> Condition exists (2:r2=1) is NOT validated
-> Hash=0d5e5f9efaa163117ebadb4aaf4f60e1
-> Observation C-multwrite-overwrite-1 Never 0 2000000
-> Time C-multwrite-overwrite-1 15.21
-> 
-> Test C-multwrite-reread-1 Allowed
-> Histogram (5 states)
-> 1       :>0:r1=o1a; 2:r1=oiv; 2:r2=0; [o0a]=1; [ptr]=o1a;
-> 8       :>0:r1=o1a; 2:r1=o1a; 2:r2=0; [o0a]=1; [ptr]=o1a;
-> 5       :>0:r1=o1a; 2:r1=o0a; 2:r2=0; [o0a]=1; [ptr]=o1a;
-> 949528  :>0:r1=o0a; 2:r1=oiv; 2:r2=0; [o0a]=0; [ptr]=o0a;
-> 1050458 :>0:r1=o0a; 2:r1=o1a; 2:r2=0; [o0a]=0; [ptr]=o0a;
-> No
-> 
-> Witnesses
-> Positive: 0, Negative: 2000000
-> Condition exists (2:r2=1) is NOT validated
-> Hash=718a1b4cb7886b1cce0aba7b2e03c928
-> Observation C-multwrite-reread-1 Never 0 2000000
-> Time C-multwrite-reread-1 22.18
+Patch 7/7 is a routine update of RCU test ratio.
 
-Hmmm...  To have half a chance of this one finding the bug, you would
-need to boot with rcupdate.rcu_expedited=1.  And/or make klitmus put
-large delays between each pair of statements.  :-/
+        Thanks, Akira
+--
+Akira Yokosawa (7):
+  intro: Silence warning from "make punctcheck"
+  Enhance fcvextract.pl with keywords of \fcvoff \fcvon
+  Suppress header comments in C-multwrite- litmus tests
+  Add setups for zref-clever's "equation" type reference
+  Update QPDF recipe to cope with strict output file name
+  utilities/gen_snippet_d.pl: Use grep command passed via env-var GREP
+  Update rcu-test.dat for Linux v7.3
 
-But still, good to see that these litmus tests are now something that
-klitmus can deal with!
+ CodeSamples/formal/data/rcu-test.dat            |  2 ++
+ .../formal/herd/C-multwrite-overwrite-1.litmus  |  2 +-
+ .../formal/herd/C-multwrite-reread-1.litmus     |  2 +-
+ .../formal/herd/C-multwrite-reread-2.litmus     |  2 +-
+ Makefile                                        |  9 +++++----
+ intro/intro.tex                                 |  3 +--
+ perfbook-lt.tex                                 |  8 ++++++++
+ utilities/fcvextract.pl                         | 13 +++++++++++++
+ utilities/gen_snippet_d.pl                      | 17 +++++++++++------
+ 9 files changed, 43 insertions(+), 15 deletions(-)
 
-							Thanx, Paul
 
-> Test C-multwrite-reread-2 Allowed
-> Histogram (6 states)
-> 3       :>0:r1=o0a; 2:r1=oiv; 2:r2=0; [o0a]=0; [ptr]=o1a;
-> 4       :>0:r1=o0a; 2:r1=o1a; 2:r2=0; [o0a]=0; [ptr]=o1a;
-> 8       :>0:r1=o0a; 2:r1=o0a; 2:r2=0; [o0a]=0; [ptr]=o1a;
-> 975539  :>0:r1=o0a; 2:r1=oiv; 2:r2=0; [o0a]=0; [ptr]=o0a;
-> 1024445 :>0:r1=o0a; 2:r1=o1a; 2:r2=0; [o0a]=0; [ptr]=o0a;
-> 1       :>0:r1=o0a; 2:r1=o0a; 2:r2=0; [o0a]=0; [ptr]=o0a;
-> No
-> 
-> Witnesses
-> Positive: 0, Negative: 2000000
-> Condition exists (2:r2=1) is NOT validated
-> Hash=b12db077cd3506d26ef6e7512c7e068f
-> Observation C-multwrite-reread-2 Never 0 2000000
-> Time C-multwrite-reread-2 19.36
-> ---------------------------------------
-> 
-> Thanks, Akira
+base-commit: e399a8841f864156a86c2150f5e39f79aa5039fc
+-- 
+2.43.0
+
