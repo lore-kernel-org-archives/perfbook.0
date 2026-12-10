@@ -1,87 +1,87 @@
-Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.214.173
+Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.214.178
 ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
-	t=1796894273;
-	b=TV381W/J0DPCI4Tt776XkI3jWCtWC7fJO0/O99nQlseXF9JyFV6kk8vHmYGHBofZT461
-	 IC+D63+aC8MBx/wPnLwSZdlXDFVN7vmNcYFBGSFLOR7kVFp1Ek1LL8/FyGZMwnkL3qSwD
-	 DM9j0wR4C3OTQ9g/eeUp8lYlKRTmWv/WGAdwgQGoZeVfd6GpEqtijbctn89zizq3asuBH
-	 BK17PnonkdUdySTkzZdbKUXo7hkVUiBYg4iq9ILeLG+pGKQ7Bm4d3rJun2Ku7MhQUTuzu
-	 hkyfnlKcA+2V/ElH8gS10KMvmX3sQ7eTTRJGsmHfm2WCGZiV8S3ewcHER91KjpGX9fQ==
+	t=1796894361;
+	b=QD/mu+uM12mnutzYvRwp8XGn3dKEOpSJDo0SvJir0/FN5RxusF3ixHjx9O1jX+1tXxMM
+	 WaD4MAaRMgV8gSGITP/Doo0QkvdefDlHoQzXmD9uXsLgOUyz86xC9C039+qISMQS+qw5o
+	 BJ7sP2nwS6I9O1UF8utBnkzThLS5u8Fw27WJlm5CtU84JLcZjc5bz2YoVVXW2kAZDCznN
+	 gN/Ie1qFWwIoqfCP0rmgsJbkk8iLI1zbnbcIH72imBgBmfOpcRT+Vs47n8WseiGUylPTJ
+	 gcL8tOcPF88xlZ0ngPEYxSf1sA+aBTm4OJapRqhCz56BcIFMJRQUHW2o7lxXJNy9/OA==
 ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1796894273;
+	a=rsa-sha256; c=relaxed/relaxed; t=1796894361;
 	h=DMARC-Filter:Received:DKIM-Signature:X-Google-DKIM-Signature:
 	 X-Gm-Message-State:X-Gm-Gg:X-Received:Received:Message-ID:Date:
 	 MIME-Version:User-Agent:Subject:To:Cc:References:Content-Language:
 	 From:In-Reply-To:Content-Type:Content-Transfer-Encoding;
-	bh=mEK92l0AXFSutrIQQNwemdcdUlAVcuc3pUAfGjyxji4=;
-	b=TeyivQ/dSV5AckEgJbnsWa8Jsly0Dr03/gCjWiLyhMvBXY3PgzgN/rNDrVkBymXRUdbE
-	 AVm3CpkodfgMb7gE6TYOWUqK41zbJTOeG/e3PGyT6PeoGf6A6tkHCQT9AWsYUrrjwDQlo
-	 pftT9NzSsbg5yWVTUqnRBI6D2vH/WOD810aqb8nmjD+ulRLyBPCV27uczcTF58s0drD6p
-	 IFUPmXV/zk9H9QtC8p+Qh2297u1HsGDeY40T3mnee5xhLDAH+54S0JS9c+PkHthTJWdNc
-	 81iSRWOjMFbRvqQmDLoZe0Ul70/vKgP/+twDDLC8CqgqXGOQtYQuv6VC5RwmCHpf/Lg==
+	bh=n/M+/fh69bp2y+sINQAjzQaZuNNUxdLZ46uZ3qYU7vg=;
+	b=obLvrK5HfoIHsaWmma7uurgfuhbB5GFiA1/RcIKijBlqkcGrglVHCfDzisig6vGD+Zgz
+	 EWb5jFK7y/a1DBAthatU6DkggnbOj+TuISLMDUNtC2QkUzBpwbvdJhFql6Z1MWoUwnAxx
+	 /YzAlLbSiGptNvw0tBs7pzHdoUWFoEOMqjf07LBNEz1hLSNrYNlwhrWDhtle5V6+/9drv
+	 y4BCmo3NlU1TD0k7xmiefBQAjIoxdO1vy4lPSGMxcPqeqpMu/jo5tGFHSByxOiC9ZK8m1
+	 gjQGb255DXLAiG9MqCUOrcw628qCfAuznjR4Xg4tlYMeKY4VhHxU5YM5/tDS4eGEIfw==
 ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
 	dmarc=pass header.from=gmail.com;
 	spf=pass smtp.mailfrom=gmail.com;
-	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=t+zp1ddk;
-	arc=none smtp.remote-ip=209.85.214.173
-Received: from mail-pl1-f173.google.com (mail-pl1-f173.google.com [209.85.214.173])
+	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=cSgqYCpD;
+	arc=none smtp.remote-ip=209.85.214.178
+Received: from mail-pl1-f178.google.com (mail-pl1-f178.google.com [209.85.214.178])
 	(using TLSv1.3 with cipher TLS_AES_128_GCM_SHA256 (128/128 bits)
 	 key-exchange X25519 server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id C2C8E606A329
-	for <perfbook@vger.kernel.org>; Thu, 10 Dec 2026 09:17:52 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org C2C8E606A329
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 7B6F4606A31A
+	for <perfbook@vger.kernel.org>; Thu, 10 Dec 2026 09:19:21 +0000 (UTC)
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 7B6F4606A31A
 Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=gmail.com
 Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=gmail.com
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=t+zp1ddk
-Received: by mail-pl1-f173.google.com with SMTP id d9443c01a7336-2f0414c1062so12690485ad.2
-        for <perfbook@vger.kernel.org>; Thu, 10 Dec 2026 01:17:52 -0800 (PST)
+	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=cSgqYCpD
+Received: by mail-pl1-f178.google.com with SMTP id d9443c01a7336-2f052ae3c86so11303885ad.1
+        for <perfbook@vger.kernel.org>; Thu, 10 Dec 2026 01:19:21 -0800 (PST)
 DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=gmail.com; s=20260707; t=1796894272; x=1797499072; darn=vger.kernel.org;
+        d=gmail.com; s=20260707; t=1796894361; x=1797499161; darn=vger.kernel.org;
         h=content-transfer-encoding:content-type:in-reply-to:from
          :content-language:references:cc:to:subject:user-agent:mime-version
          :date:message-id:from:to:cc:subject:date:message-id:reply-to
          :content-type;
-        bh=mEK92l0AXFSutrIQQNwemdcdUlAVcuc3pUAfGjyxji4=;
-        b=t+zp1ddkrTN9D0K0NYFf/vGLUlA4nB4AU7s5x9dVy1iwIMSemDOarIVkm4LxVwhOrQ
-         dyLsnviDqCMoTshJnlGs/yeOFjrULpwnieRNB71SNSA3gG5pYHahYybaJeF26z7KnoC7
-         2GZgPOYJZXR2n8gOTEx2UlmOxMttaRaVVV1R4qFRAWN5YMFLi/R9j4zJhlFGDDmBWN6o
-         pCj5mY+ClN0pdgC14gXIEUmBaJ1Ce61X6Spst3GAiNvKaS3Y3A7BooqQJnO9b9PFbna+
-         WombosPYDFvrGgh6qQu12tfeGxxU26MMp5M6X+WqKjNeVwZQvA8cOH1r5qabGamQtZSk
-         ARsw==
+        bh=n/M+/fh69bp2y+sINQAjzQaZuNNUxdLZ46uZ3qYU7vg=;
+        b=cSgqYCpDPyi04tKDLTxBW5i6ytd6f8b8lFpdxJSp6Aaf70p+CstkcL1oxq92J7zRCo
+         TRQLNZZM2NU1yknQyVihV3oUfsA8oV99ANddd3eL0d8uJByx2mVlinEaiE2hYS5Nyvi1
+         47SHl947b+p4T7ahPsnGhFi5G7DFiONn3eqoEk/QDcBT5KRkxvpUfSQrII06JwKOQt6t
+         0FOX9/tkuEP1SQ3dEMcPqQ9UNLGgk7XLEkZncVRsr2JJia5s7UPXXD6ZHKeg5sRByADb
+         rB85ydokANQFDnJkpX+i9cutfzcX2HK2HXkLKuxNzwbjcunou+0KOPmK9MtVIGNNKkHu
+         gteg==
 X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=1e100.net; s=20260707; t=1796894272; x=1797499072;
+        d=1e100.net; s=20260707; t=1796894361; x=1797499161;
         h=content-transfer-encoding:content-type:in-reply-to:from
          :content-language:references:cc:to:subject:user-agent:mime-version
          :date:message-id:x-gm-gg:x-gm-message-state:from:to:cc:subject:date
          :message-id:reply-to:content-type;
-        bh=mEK92l0AXFSutrIQQNwemdcdUlAVcuc3pUAfGjyxji4=;
-        b=Au+qTCjDHtioVEVD7dZh0zcsqesvpjBc2Ntodf0YulfKvklAQP36xWbPUcTqsKs1ys
-         zkuCBhZYQcjlj6CQmDQLxV0vFs6iaZnMI/mhkW9BIQUGVO5/oawM7hnuuWyjzQj6+Xia
-         FAPcttuu9Xwv4xHgzGhqLEunk87UZHQqKmiAddTZzQbA0lzirOWMR4yhbKZPe70Ta6Po
-         kZpyJzSRH7X7XGV48FV3BOBHrPehMOi0ZZul8JZUR5jcDGrufYV+/+ACLtRdi0/VU++w
-         JXAtIKHIOOWUCq0q3pjRfdprpKuH5B0KS+mabVrl4n9GtFHNqV53WXYWbFUWpDpeOy/A
-         P9Fg==
-X-Gm-Message-State: AB4q+uFhOrn/dHMg+18iv11IFg7dMkf1k16vUIC1xzfiUKmRupNhoFxk
-	cPydW1V23Jx7vwwPH/BPg9iUuuci0nCisQfQaWlwhyWVmiQ/idgkvfpGwjVyRg==
-X-Gm-Gg: AZFdTZdwlVj2uWAglWWYSuUv6zHfBE8LXrwhLP7dVwBmOHAXycp8EEsdeD3EvR1jnb8
-	riI/6PU4XmXlJRjhE8PtEr9GmDw3w42lvbhNBqW9F3hAxCyNqPHVH12G95hkaEVXPTonyRzreBW
-	8CvPZhR4JNukdHmszQnuCeHTtZxTMcpXOyJ86Rt5vkvYtYvfLieuq8M010f4qXFOEvtczw8xGUk
-	kNMC/BjxJi89G0uhXaBjcXDlKn1T3Eb+EXmiUBGK25M/WtwmSXjEccDjCa+1NXgl9R5sA8/6D8O
-	FetXF/VLKfvGyNRYgMLXTx5uxINVgw8edWIyh3b/61Uh5N5ZfeUau7cEoau3CPDlrfgBDAtMVrO
-	FR0a4PGi8pOII9LmyUU3BHmiaHUEpRBJxZTl52Xdv/yK9o7m8iG5+TBkK7B7c4y8fx3W3V1KYth
-	q5n4XJ2/hXWe/JJweRMjbhAczxuieo+bKAVw2Salm59tU4g1ZCrdz5ehXXmb0bYdJg2IuMCtSsd
-	3TTdQKJ7t9n9HTHdUY0SMljt0gox8SQcm8UzhpXZ4f3UIQiyuXvDR6kObBtjnrwNq40yepNkyqt
-	K/sYLKkZXH2L6EuxirzJu7kNoukUe9kZ9umcn1l8xzw2zAwpqyVwPN89Pv7mxJPhQnMS2u8FTQ=
+        bh=n/M+/fh69bp2y+sINQAjzQaZuNNUxdLZ46uZ3qYU7vg=;
+        b=cY6N1Z/ucyo8ei+wls1xWZAt39O6UWGpRUFoqSW2IMnvAZiw+90hWgZcqH481kKCXM
+         hljdqC7k0CDvoiPf1wVFwMMrw5J5i5iYEKToccSGCU4NstZJxZqaa6tL1O7F69erdh1P
+         1HJMFA16oyqa4OyLf5ridDxaXCXh7E6S6ZrizRRlGgwVYuK+/mkvCGkxlC2vSDVSSu8c
+         E2+sa/qKAPHPF1VT0Cay2XaCp823PmCVNt7THTBFP9ge0F3i4NTjf1pT1jNriqbqUW0I
+         dLwBUvBax5jFTq1c5+K7FyxRDyAtkgVryblTfitBKqAr3jsvitvZCBHEnROZhkSeMrZ1
+         U/7A==
+X-Gm-Message-State: AB4q+uHJmsXbh77W1vlpbBUWxRCm/jC1m5YboY2N3K7j68ZYUuR1ks6Y
+	T4PWoMhd7p2PJzNGfLFhjcI/0L6aFgnPC/rvNwspdg99OI3xr+Y93FVE
+X-Gm-Gg: AZFdTZfe3Z+29i1mOGKbXc61vrL6TPBwK9vz3U6WaZTPUoyg5LR+zK18w7RGstRyc22
+	bcfDAtKlSJoKqRvwgw4IcG8l4kWX/zLimG4Q+HcGPzk1m/dv3nPdbF6ZMeRCxaBzvXRQkU3UunU
+	wh4+2yThVHXKk9WJCb0PhNxcmuEDEiKHP0l9wo3V4T5gW+Mkoqux/tsWuKDuv8jMhJgP44Xdg1/
+	NDemVhwK6X2UaWJiyze/IW15VLFk1n2107gqSjqwy+UTA8+Gq8mSs/Ov3c1IaGMlPZt+Ge+DG+0
+	e1DfqvxlCAU4NsAD7rf9vg+UvXQsnPgnbaq7WQ59Lf1YXmcwH95wIKaAkTBjunO/mebyeHks1vJ
+	zuu2yzdl+novsK0LXRsNZpjviR0q9SYxwpPvwqzWGdvTyPo16exrWot6CJRpcbIRFK+4TO5nbq7
+	KzAZTZB3SqmdtFNfEoVwqVvjROlyQ1ShQ5nkq37BsXQFOZ3bi4GY0fL2MoOgyuH+d84zv4jF1yS
+	1QgUTbXKkdCQP7Tvd2RluMzuOMyQhlnzkCVf/k2AaWn7HIDorjTm/bmu5Quv0odj4iBtWHiGX/+
+	ub5GP1Blu9tpwQjheyqP6z0ZlTM++RkFwNSJGtO+/WzwGu5xaZ/tMGODk1uItbjpiYPFFSLt1g=
 	=
-X-Received: by 2002:a17:902:f64d:b0:2f1:95c8:a70c with SMTP id d9443c01a7336-2f42c3f6da5mr52620975ad.17.1796894271951;
-        Thu, 10 Dec 2026 01:17:51 -0800 (PST)
+X-Received: by 2002:a17:90b:4c89:b0:3b0:a3eb:75a0 with SMTP id 98e67ed59e1d1-3b86f6b9120mr5684767a91.23.1796894360772;
+        Thu, 10 Dec 2026 01:19:20 -0800 (PST)
 Received: from [10.0.2.15] (KD106167137155.ppp-bb.dion.ne.jp. [106.167.137.155])
-        by smtp.gmail.com with ESMTPSA id d9443c01a7336-2f42c3c555bsm35803025ad.28.2026.12.10.01.17.50
+        by smtp.gmail.com with ESMTPSA id 98e67ed59e1d1-3b89f97e252sm1460904a91.3.2026.12.10.01.19.19
         (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
-        Thu, 10 Dec 2026 01:17:51 -0800 (PST)
-Message-ID: <f32963f4-e85b-47c4-bb85-3a7399cc2671@gmail.com>
-Date: Thu, 10 Dec 2026 18:17:51 +0900
+        Thu, 10 Dec 2026 01:19:20 -0800 (PST)
+Message-ID: <e4f5d70e-78f8-4bf5-afb1-dc9021763aef@gmail.com>
+Date: Thu, 10 Dec 2026 18:19:20 +0900
 X-Mailing-List: perfbook@vger.kernel.org
 List-Id: <perfbook.vger.kernel.org>
 List-Post: <mailto:perfbook@vger.kernel.org>
@@ -92,7 +92,8 @@ List-Owner: <mailto:perfbook+owner@vger.kernel.org>
 Precedence: list
 MIME-Version: 1.0
 User-Agent: Mozilla Thunderbird
-Subject: [PATCH -perfbook 1/7] intro: Silence warning from "make punctcheck"
+Subject: [PATCH -perfbook 2/7] Enhance fcvextract.pl with keywords of \fcvoff
+ \fcvon
 To: "Paul E. McKenney" <paulmck@kernel.org>
 Cc: perfbook@vger.kernel.org, Akira Yokosawa <akiyks@gmail.com>
 References: <a4471d16-5f85-4916-a281-129f27d41b9d@gmail.com>
@@ -102,25 +103,91 @@ In-Reply-To: <a4471d16-5f85-4916-a281-129f27d41b9d@gmail.com>
 Content-Type: text/plain; charset=UTF-8
 Content-Transfer-Encoding: 7bit
 
+While comment blocks in C code are excluded by default when included
+as listings (code snippets) into perfbook, those in litmus tests are
+not taken care of.
+
+Recently, Paul added a couple of litmus tests whose header comment
+blocks are too wide for column width of 2c builds.
+
+It is possible to make those comment blocks hidden by putting
+"\fcvexclude" to every line of the comment blocks, which is not nice.
+
+Making fcvextract.pl be able to hide comments automatically would
+be trickey as both "(* ... *)" and "/* ... */" (context dependent)
+comment styles allowed in litmus tests.
+
+Instead, use new keywords of \fcvoff and \fcvon as markers for
+suppressing part (or all) of a comment block to be printed.
+
+Example 1:
+
+    (*
+     * comment block line 1
+     * comment block line 2                     \fcvoff
+     * comment block line 3
+     *    ...
+     * comment block line n                     \fcvon
+     *)
+
+  in .fcv
+
+    (*
+     * comment block line 1
+     *)
+
+Example 2:
+
+                                           (* \fcvoff *)
+    (*
+     * comment block line 1
+     * comment block line 2
+     * comment block line 3
+     *    ...
+     * comment block line n
+     *)
+
+Here, "(* \fcvoff *)" suppresses its own line and the followings,
+and closing "*)" at the bottom is treated as the end marker of
+suppressed block.
+End result:  The whole block is omitted in .fcv
+
 Signed-off-by: Akira Yokosawa <akiyks@gmail.com>
 ---
- intro/intro.tex | 3 +--
- 1 file changed, 1 insertion(+), 2 deletions(-)
+ utilities/fcvextract.pl | 13 +++++++++++++
+ 1 file changed, 13 insertions(+)
 
-diff --git a/intro/intro.tex b/intro/intro.tex
-index 3fa4bde2..535a6701 100644
---- a/intro/intro.tex
-+++ b/intro/intro.tex
-@@ -1369,8 +1369,7 @@ Key points of this chapter include:
- \item	A given project must choose at most two of performance, productivity,
- 	and generality (see \cref{sec:intro:Parallel Programming Goals}).
- \item	Use of multicore hardware is one optimization of many, and there
--	are many ways to optimize for
--	footnote{
-+	are many ways to optimize for\footnote{
- 		And things to optimize for, including battery lifetime.}
- 	such hardware, as discussed in
- 	\cref{sec:intro:Alternatives to Parallel Programming}.
+diff --git a/utilities/fcvextract.pl b/utilities/fcvextract.pl
+index 788d4509..aeef52c4 100755
+--- a/utilities/fcvextract.pl
++++ b/utilities/fcvextract.pl
+@@ -168,6 +168,15 @@ while($line = <>) {
+     if (eof) {
+ 	last;
+     }
++    if ($extracting == 3) {
++	if ($line =~ /\\fcvon/) {
++	    $extracting = 2;
++	}
++	if ($line =~ /\*\)/ || $line =~ /\*\//) {
++	    $extracting = 2;
++	}
++	next;
++    }
+     if ($extracting == 2) {
+ 	if ($line =~ /$end_re/) {
+ 	    last;
+@@ -175,6 +184,10 @@ while($line = <>) {
+ 	if ($line =~ /\\fcvexclude/) {
+ 	    next; # skip this line
+ 	}
++	if ($line =~ /\\fcvoff/) {
++	    $extracting = 3;
++	    next;
++	}
+ 	if ($c_src && $line =~ m!$lnlbl_re2!) {
+ 	    $line = $1 . $esc_bsl . "lnlbl" . $esc_open . $3 . $esc_close . $4 . "\n" ;
+ 	}
 -- 
 2.43.0
 
