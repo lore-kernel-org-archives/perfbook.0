@@ -1,87 +1,87 @@
-Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.215.180
+Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.214.170
 ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
-	t=1796894436;
-	b=f7Ox4lzs5eRaMfjBU4K1CmSlTz5jdOO9aJ3LsEPYSJoCS/EIK8tY861dquilAFlSSeWo
-	 iCTwp/ZZWjUEis1FqmMwkxGy6sbEENZYIuq6E72gFxC/nO4Y1VJKpx4ZQaBoE7xv6+FEW
-	 zuuCAeUv36jPWrVjTP5G526w0fz/wCcBEk6q9aIDLDJCPz5A0IY4IdbRVdf6ot6V3m1+M
-	 s1gcKvzjmB+9x3FeULefg6JkduCB4DwGAIk/WBI5wKkhl7fJKiDdZH/OcGtkUca/f4c+W
-	 WxpPlgA6a3FMsO9zPlgl1HSfgF/HlYeI4IRkET6VvD+JixOyYVQh+Lp+38NnY+Oa68w==
+	t=1796894546;
+	b=gaTi7g3YVY930lpZU1VejRvW9m4s28U4PZpw0qNwzdlKCM49hEKlrhKoyHOXJMD2ZiDp
+	 Wg8dhqPnW045dckdDg24qSifJWkcYUwfRVenWBtCZxwJLZuhZoa8LHiptNT3Q4uRDgDM6
+	 DS5rNQU9PR33ZnDDwXdQHarbdd8frkIIvAt4kOFrJlbD5ZRU76ffGqDsjfauYJxDQcGuJ
+	 8+COZ6nwHHhd6T2GB/X9+KBBXnNywjnm1viNdn4myGsG5sQoQOnpIUY/d4N0pJdL2kSf7
+	 Lic40gwTTHdimm7WE6lHQz3ZZrTKmNX4dU0v4nbABYCFEbu9ddOfziXQGlSF+hTQTeg==
 ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1796894436;
+	a=rsa-sha256; c=relaxed/relaxed; t=1796894546;
 	h=DMARC-Filter:Received:DKIM-Signature:X-Google-DKIM-Signature:
 	 X-Gm-Message-State:X-Gm-Gg:X-Received:Received:Message-ID:Date:
 	 MIME-Version:User-Agent:Subject:To:Cc:References:Content-Language:
 	 From:In-Reply-To:Content-Type:Content-Transfer-Encoding;
-	bh=eCRCLxF/XDr6m33uEK7eRbhHfevuLf6Vn3MY+8EeYaY=;
-	b=NmWpK2ffod/vGXbQMk3VtE3jYqF5m8lwoOLKaQc8u+FIXJF6GrI6r3ahtCg4+m67vzYy
-	 UeKbA2o4m5mzxpTENQgWS9MgkbmdSjq2uoxwJLEVK9GyUrKOyLChYwgmQNZ5juUqlIuTf
-	 4d7R4GWe/SOGDRr71BvGbo5lH4XgGucoXY6VtC06Ur1VYXtzEhvCJItLNhryXplPVfAcj
-	 yZ6OPJrmPRIsSlYPW29zXad8D8xJs2xxunoOqf2UsjCy0uztAdSsSL2lTaqaDaHUXYeH7
-	 fhLwffOfR3pE6pyImCMOdms3NDrSLqa8QH46pGP6rv/aNcgSxceP+AHZ4sVRjyrU+TA==
+	bh=50sjqfbCBehrztVrMs4ZZPoZyI/OG7ATUij0rU1ADOU=;
+	b=ziuZJzsBbNXf5XkH9/9VlQwPHz/GVHAu+RSM9BX3xTfmFglnZYu+uQKgvXfiY2qvagk7
+	 ro14yclsWGdTjaKNfiprKMdccxAja/7ukb1aiPDeToJmB9R1ETgJDW2UmIAQBM4XncwR5
+	 nRnKN9k8QiUuBNM24FahK915GN2cdQVlylmceIZs58+9Zxb7wcelSINGToOBUcdv5TmMX
+	 j0ySTHgcoqxXnSTiney9DpxFtjlZnwaZCJZlysjRHFDTppLOa+znidnUbhgwxMFPWJiNo
+	 ViD7v8nXM2tmZmypuxyGT6u0BpknRWkQtTx7+SozJl83PXnSB8+tWCsQQIhhBS0Pk6A==
 ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
 	dmarc=pass header.from=gmail.com;
 	spf=pass smtp.mailfrom=gmail.com;
-	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=PLuBdAUB;
-	arc=none smtp.remote-ip=209.85.215.180
-Received: from mail-pg1-f180.google.com (mail-pg1-f180.google.com [209.85.215.180])
+	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=K8IawVJB;
+	arc=none smtp.remote-ip=209.85.214.170
+Received: from mail-pl1-f170.google.com (mail-pl1-f170.google.com [209.85.214.170])
 	(using TLSv1.3 with cipher TLS_AES_128_GCM_SHA256 (128/128 bits)
 	 key-exchange X25519 server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 969A7606A32E
-	for <perfbook@vger.kernel.org>; Thu, 10 Dec 2026 09:20:36 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 969A7606A32E
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 57D23606A323
+	for <perfbook@vger.kernel.org>; Thu, 10 Dec 2026 09:22:26 +0000 (UTC)
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 57D23606A323
 Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=gmail.com
 Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=gmail.com
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=PLuBdAUB
-Received: by mail-pg1-f180.google.com with SMTP id 41be03b00d2f7-cde4b4e936fso425124a12.1
-        for <perfbook@vger.kernel.org>; Thu, 10 Dec 2026 01:20:36 -0800 (PST)
+	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=K8IawVJB
+Received: by mail-pl1-f170.google.com with SMTP id d9443c01a7336-2f01f296937so17494895ad.3
+        for <perfbook@vger.kernel.org>; Thu, 10 Dec 2026 01:22:26 -0800 (PST)
 DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=gmail.com; s=20260707; t=1796894436; x=1797499236; darn=vger.kernel.org;
+        d=gmail.com; s=20260707; t=1796894546; x=1797499346; darn=vger.kernel.org;
         h=content-transfer-encoding:content-type:in-reply-to:from
          :content-language:references:cc:to:subject:user-agent:mime-version
          :date:message-id:from:to:cc:subject:date:message-id:reply-to
          :content-type;
-        bh=eCRCLxF/XDr6m33uEK7eRbhHfevuLf6Vn3MY+8EeYaY=;
-        b=PLuBdAUBFhzHHFnadLPXGzLtKnZayQz+pOCXcj2D3+ceKSN97xr5Jh7wh8Fgq1k2eH
-         ucX9HnSkskqfrJEaMFCb+pB4LPV7A41ADOLjijDf/pcjxlnTY7JClMhwns0Xmlz+4Kiv
-         +9330CcSd+WEQdTDQAXr/jE9zGdbdEF0mqrrKURgt6tYozJvE7oLjvgMl6zlERdeJDYe
-         kZwf+VwZ56kb/Mgs47dS42gAygteo6a+7eLXxo4W44zu0kSdBuMmH8jPFagyZgDuBbO1
-         pZKtVK1YENOnHCfmYmH+nvJ3adWlaua3RUaTZZaZBOrP/8FadTC6D9xIdCcb2KKkzlla
-         WTfg==
+        bh=50sjqfbCBehrztVrMs4ZZPoZyI/OG7ATUij0rU1ADOU=;
+        b=K8IawVJBDwAiQiHXXIiKN1opDTBjScQI9Nne9MtwouL16q5DA2SEvoa421Irt5lWVU
+         LvspTPEgNhypZfKh7VPJNammiZjyPihJBRzsJ2+kBuFkaIEWZ9iO0JVxJcAMge45NA1R
+         pZ5qpG48UtYJAjCpRmMWA583njja2nu/aC7lfDx7L0C+2PSPtgK/dd5X2JgxrkNXQxKG
+         52q6gnxSVgLyTlq65nF3Puv5tslJ/Q7XqD7Uv6agnD5RM3ImeUBkJowUi85JQ/zA4Qdo
+         h33hHzhm9Yo91RIVZcX33sdu55eX6ZuUnTwfm/1TtJ+rMF8IK0O+DtCxPYnlqAE271b+
+         HFHg==
 X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=1e100.net; s=20260707; t=1796894436; x=1797499236;
+        d=1e100.net; s=20260707; t=1796894546; x=1797499346;
         h=content-transfer-encoding:content-type:in-reply-to:from
          :content-language:references:cc:to:subject:user-agent:mime-version
          :date:message-id:x-gm-gg:x-gm-message-state:from:to:cc:subject:date
          :message-id:reply-to:content-type;
-        bh=eCRCLxF/XDr6m33uEK7eRbhHfevuLf6Vn3MY+8EeYaY=;
-        b=rp9D+7noexsKr/wyo6b4G/tZxHOHszUqDL7QJTw+sABZR0T8Kjo7vQKi1pGrb3RpAJ
-         33cUQeQ+X5+tX3vdJpvJH4GD4ckcwFpi0klPaNDQnlUM+sqxT+I9L4z7MlYmb86qux34
-         +ruHv74ok6D+3UVcE50kr8keHHoUFSETigGTNptR76M0Ek5FzDnyB/twWvZfudVPZKzT
-         2h7ejaz0BnFQjnPKCughy/QfpRyyVnRBdoJaDZr4cMrhzfCA4FTWAOhZDKcHJ9wa+0ks
-         9LW2z7+WNcUa94wgN4b1D6TU1zm3cTfC3pj7d1q2ookEXW72fbvGH7xzQ0Vf+xBvJh5d
-         gugg==
-X-Gm-Message-State: APuU4Z/uvPl70MYVY2Ep6j4wSjARRpWOdB/4ErR/Wk6C96NtzNRppd/C
-	vK/C0MHLARRj/yl6uJTgAjxN37UdWCkhKDt8Sst/vYumOKGIlUtu1toT
-X-Gm-Gg: AZFdTZeE7R7TCJ80YYuTZoCEkrKfXNjrXBwTBObKnEMhjGBLVQmQ5VkU4mbTuZL6vGb
-	CFldh28zf7mItGYmv6t/abuyQA1z9Fq2J1qLOC4BgaqY+lC34x3uZHLpC29Zjy6iuXW9yKR4Y9k
-	z8hF4oN1HjdzmNOo/q4gGip4eDdEOgM0jf5t+6Y6D99Pe9EKQA/5tUr3di/Fk2n67xFVocfLcjQ
-	VD2P1qYW04sShhWWP9fP9ML4vV1Wre9ybboeXCWyK9u1jbAnMD/sQSYpkbnQJN0603qRYhcNVVn
-	MJ3emxJJV1vqhsV1ZwZ69CXkq0xnfEhjiWnae3YrdghJVeJzoMT+OZ2UKlkpLsKClE/9sLry1K8
-	g7OVr8grP1Q7PlO1wg3f81joOHElg3UDpWrGEzZJ5HzV0ZrROv+CnlfYVilawmqvacRVhdzGUrf
-	rQyQpfuZExAcmTQSU0GTjXOmlszXpxJVXvn7E7cOvWZ+wRRR/ljuoBf3+Qj4EqV1oH4nFO7ES3u
-	ISzfaLTmq5OeXf4VFijB2Lv13kbdb3mHJYZtp/mdTAAisoVbuv29fGapHs2CS5AYf857q4d5h2d
-	elslECBzZ7UmBruNCk7enX5oQSPjrM0p4nhBOFlXXFtUr7LYIMlJZyERT2L4CxGW4k5Gf7bR+Q=
+        bh=50sjqfbCBehrztVrMs4ZZPoZyI/OG7ATUij0rU1ADOU=;
+        b=PMej3/sO9BS4D5G1sqd3XlNCX22oXB4hkF3tmx/A4/txG7ANGQ8KrnYTn6sNx2qOx3
+         Fy1OyBrXw0ssv+HfGKDIgf/XJcFto5Z5yxylg6flNVHp2Pnj5xehOKQ5VNuNisE0C+hQ
+         FOcShYK67ludS10GmXtRu5WlXntQGybgmKo0FRYOQcVzjtOYom+SO+TRKMR0assj+F9i
+         jB0mxCmOeBZObX2agdBDqJkh51m0/JO+n7kkz5tw06hhgbssgjmue0r7tGtdFLR6s5gZ
+         eec/C68B0BZmdYHKyPeRKQTVs7QBn2We8ONS094+7C5AeRolfTJuzE2pOWMNueEAAFMz
+         47lA==
+X-Gm-Message-State: AB4q+uEwzNvTj0gW3PBhwpqPW6f/WY0J3LgsyIRZafxDoSJDlV1IqqO+
+	/l4XNT4shhxGiSopYZKYnd0ud5bBzyTESobRj44z3Q+f9V2dAf/Agjho
+X-Gm-Gg: AZFdTZcRg9vDfm0nZCFGPqLCuMpJRAsh6qJL2UVxHLOcTiStBxzFIjbkjaIcsHuMDdy
+	IDCDg2tshEpyrgBUWrrY4eDnI6mSy6BNw6vwYG1IE3DznBgtR+HcFWbTf+uXadecEq+66PIP01l
+	dJ3C4S7FDpuj/+E/cMTSJ1lfDRWMGeUB6GyU6vy2sZ1pcrSgMpsBfLriP/3y1VCtcN9XhJRrESC
+	PpxV0jnd9lPrKQ+iEqeXSA2rgbXwc76eSheXq1y0aJBemgSLL+su4FAKOChYEFsbMcyozz2UxRs
+	qSmzqpSPqXqWGmjYL5yAb4Zx6RWDm9zUCwBKgrx5CJKkwvZ9WFUnNHlYXAn6bsoXikvmVUtjTHJ
+	66Q4VrOb4cSw2MpojCE9Oi7UmXT12umeFxtHJ/dsDPuFl8pCDI/Fu6MCK+hbzz650OH+D3E58Tl
+	uFtC5EyPdu3EvA9ZWXv6+pEkWw1Z15sgaRNY904dfJ75BsOG7HgACCCm52xktfzK5VJ8yRxL9IZ
+	x7teUR0EW3ChgvkrtRgsPhVg09JYejkL0RXBI7axfa/+lz0kjfUzJkXpEBVpUqleXesXcygy3Ja
+	5ZIHhNQOtpQXyCk/HqSTYAPYW7pN21yd5PDvNWvTy+jtNCHI4+TBWOTwj4GIoQ1cN+qyoMq+7A=
 	=
-X-Received: by 2002:a05:6a21:47c8:b0:3d8:e57a:5a5b with SMTP id adf61e73a8af0-41dada9214bmr1297744637.5.1796894435821;
-        Thu, 10 Dec 2026 01:20:35 -0800 (PST)
+X-Received: by 2002:a17:903:15c7:b0:2ef:e25e:e13c with SMTP id d9443c01a7336-2f42c34a4ccmr58726605ad.5.1796894545627;
+        Thu, 10 Dec 2026 01:22:25 -0800 (PST)
 Received: from [10.0.2.15] (KD106167137155.ppp-bb.dion.ne.jp. [106.167.137.155])
-        by smtp.gmail.com with ESMTPSA id 41be03b00d2f7-ce173b81eaesm3249792a12.1.2026.12.10.01.20.34
+        by smtp.gmail.com with ESMTPSA id d9443c01a7336-2f42c3dad93sm36242105ad.42.2026.12.10.01.22.24
         (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
-        Thu, 10 Dec 2026 01:20:35 -0800 (PST)
-Message-ID: <4337420d-6f80-4329-8410-41c32631399d@gmail.com>
-Date: Thu, 10 Dec 2026 18:20:35 +0900
+        Thu, 10 Dec 2026 01:22:25 -0800 (PST)
+Message-ID: <217f85af-7366-4c7e-842d-69d51cc3a49e@gmail.com>
+Date: Thu, 10 Dec 2026 18:22:25 +0900
 X-Mailing-List: perfbook@vger.kernel.org
 List-Id: <perfbook.vger.kernel.org>
 List-Post: <mailto:perfbook@vger.kernel.org>
@@ -92,8 +92,8 @@ List-Owner: <mailto:perfbook+owner@vger.kernel.org>
 Precedence: list
 MIME-Version: 1.0
 User-Agent: Mozilla Thunderbird
-Subject: PATCH -perfbook 3/7] Suppress header comments in C-multwrite- litmus
- tests
+Subject: [PATCH -perfbook 4/7] Add setups for zref-clever's "equation" type
+ reference
 To: "Paul E. McKenney" <paulmck@kernel.org>
 Cc: perfbook@vger.kernel.org, Akira Yokosawa <akiyks@gmail.com>
 References: <a4471d16-5f85-4916-a281-129f27d41b9d@gmail.com>
@@ -103,52 +103,33 @@ In-Reply-To: <a4471d16-5f85-4916-a281-129f27d41b9d@gmail.com>
 Content-Type: text/plain; charset=UTF-8
 Content-Transfer-Encoding: 7bit
 
-Make use of \fcvoff above each header comment.
-(Example 2 in the previous commit's log.)
+This restores the style of "Eq. 11.n" for equation refs in
+Chapter 11 (of cleveref) in the zref-clever substitution builds.
 
 Signed-off-by: Akira Yokosawa <akiyks@gmail.com>
 ---
- CodeSamples/formal/herd/C-multwrite-overwrite-1.litmus | 2 +-
- CodeSamples/formal/herd/C-multwrite-reread-1.litmus    | 2 +-
- CodeSamples/formal/herd/C-multwrite-reread-2.litmus    | 2 +-
- 3 files changed, 3 insertions(+), 3 deletions(-)
+ perfbook-lt.tex | 8 ++++++++
+ 1 file changed, 8 insertions(+)
 
-diff --git a/CodeSamples/formal/herd/C-multwrite-overwrite-1.litmus b/CodeSamples/formal/herd/C-multwrite-overwrite-1.litmus
-index a1f18493..7bccd38d 100644
---- a/CodeSamples/formal/herd/C-multwrite-overwrite-1.litmus
-+++ b/CodeSamples/formal/herd/C-multwrite-overwrite-1.litmus
-@@ -1,6 +1,6 @@
- C C-multwrite-overwrite-1
- //\begin[snippet][labelbase=ln:formal:C-multwrite-overwrite-1:whole,commandchars=\%\@\$]
--
-+							(* \fcvoff *)
- (*
-  * Result: Never
-  *
-diff --git a/CodeSamples/formal/herd/C-multwrite-reread-1.litmus b/CodeSamples/formal/herd/C-multwrite-reread-1.litmus
-index 7e30b77d..045068b8 100644
---- a/CodeSamples/formal/herd/C-multwrite-reread-1.litmus
-+++ b/CodeSamples/formal/herd/C-multwrite-reread-1.litmus
-@@ -1,6 +1,6 @@
- C C-multwrite-reread-1
- //\begin[snippet][labelbase=ln:formal:C-multwrite-reread-1:whole,commandchars=\%\@\$]
--
-+							(* \fcvoff *)
- (*
-  * Result: Sometimes
-  *
-diff --git a/CodeSamples/formal/herd/C-multwrite-reread-2.litmus b/CodeSamples/formal/herd/C-multwrite-reread-2.litmus
-index 96b5ce58..e7b06c03 100644
---- a/CodeSamples/formal/herd/C-multwrite-reread-2.litmus
-+++ b/CodeSamples/formal/herd/C-multwrite-reread-2.litmus
-@@ -1,6 +1,6 @@
- C C-multwrite-reread-2
- //\begin[snippet][labelbase=ln:formal:C-multwrite-reread-2:whole,commandchars=\%\@\$]
--
-+							(* \fcvoff *)
- (*
-  * Result: Never
-  *
+diff --git a/perfbook-lt.tex b/perfbook-lt.tex
+index 4797c951..8812c904 100644
+--- a/perfbook-lt.tex
++++ b/perfbook-lt.tex
+@@ -473,6 +473,14 @@
+     Name-pl=pages,
+     name-pl=pages,
+   }
++  \zcRefTypeSetup{equation}{
++    abbrev=true,
++  }
++  \zcLanguageSetup{english}{
++    type=equation,
++      namesep={\,} ,
++      refbounds-first-sg = {,,,} ,
++  }
+   \newcommand\cref[1]{\zcref[nocomp]{#1}}
+   \newcommand\Cref[1]{\zcref[S,nocomp]{#1}}
+   \newcommand\cpageref[1]{\zcpageref{#1}}
 -- 
 2.43.0
 
